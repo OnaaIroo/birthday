@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Happy Birthday</title>
+  <link href="https://fonts.googleapis.com/css2?family=Jua&family=Jura:wght@300;400;600&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            biruGelap: '#3C46A1',
+            biruTerang: '#B6DEF6',
+            teksButton: '#E9F7FF'
+          },
+          fontFamily: {
+            jua: ['Jua', 'sans-serif'],
+            jura: ['Jura', 'sans-serif']
+          }
+        }
+      }
+    }
+  </script>
+  
+  <style>
+@keyframes floatCake {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+.animate-cake {
+  animation: floatCake 3s ease-in-out infinite;
+}
+
+  </style>
+</head>
+
+<body class="min-h-screen font-jura">
+  <div class="relative min-h-screen overflow-hidden flex items-center">
+
+    <!-- bg -->
+    <img 
+      src="img/Untitled (1).png"
+      alt="Background"
+      class="absolute inset-0 w-full h-full object-cover -z-10"/>
+
+    <!-- bendera -->
+    <img
+      src="img/bendera-removebg-preview.png"
+      alt="Flags Left"
+      class="absolute top-0 left-0 w-48 md:w-72 object-contain"/>
+    <img
+      src="img/bendera-removebg-preview.png"
+      alt="Flags Right"
+      class="absolute top-0 right-0 w-48 md:w-72 object-contain scale-x-[-1]"/>
+
+    <div class="container mx-auto px-4 sm:px-6 py-20">
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-10 items-center">
+
+        <!-- kue-->
+        <div class="flex justify-center order-1 md:order-none">
+          <img
+            src="img/kue-removebg-preview.png"
+            alt="Birthday Cake"
+            class="w-56 sm:w-64 md:w-80 mr-32 drop-shadow-xl animate-cake"
+          />
+        </div>
+
+        <div class="text-center md:text-center">
+
+          <h1 class="font-jua text-3xl sm:text-4xl md:text-5xl text-biruGelap mb-5">
+            HAPPY BIRTHDAY !!
+          </h1>
+
+          <p class="text-biruGelap text-sm sm:text-base leading-relaxed mb-4">
+            Di umur yang baru ini, semoga semua cita-cita yang selama ini kamu
+            simpan dan perjuangkan perlahan menemukan jalannya.
+            Semoga langkahmu selalu dikuatkan, hatimu dijaga, dan hidupmu
+            dipenuhi hal-hal baik.
+          </p>
+
+          <p class="text-biruGelap text-sm sm:text-base leading-relaxed mb-6">
+            Doa-doa dariku tulus untukmu. Semoga kamu selalu diberi kesehatan,
+            ketenangan, dan keberanian untuk terus melangkah.
+            <span class="font-semibold block mt-1">
+              Keep going, trust yourself. You're doing better than you think.
+            </span>
+          </p>
+
+          <!-- button -->
+          <button
+            class="bg-biruGelap text-teksButton px-6 sm:px-8 py-3 rounded-full
+                   hover:scale-105 hover:bg-[#2f3790]
+                   transition duration-300 shadow-lg text-sm sm:text-base">
+            <a href="video.html">klik untuk melihat kejutan</a>
+          </button>
+
+        </div>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>
